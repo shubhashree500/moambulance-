@@ -1,0 +1,6 @@
+export {default as ambulancerevenue} from "./ambulancerevenue.png"
+export {default as ambulancetype} from "./ambulancetype.png"
+export {default as moambulancepatients} from "./moambulancepatients.png"
+export {default as timetaken} from "./timetaken.png"
+export {default as totalrides} from "./totalrides.png"
+export {default as typeofpatient} from "./typeofpatient.png"
